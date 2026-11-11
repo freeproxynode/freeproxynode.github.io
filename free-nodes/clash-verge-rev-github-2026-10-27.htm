@@ -205,6 +205,21 @@
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Potatso Lite 是否可以手动管理多个节点？</h5></div>
+    <div class="panel-body">
+        支持。用户可以手动输入节点参数或扫描二维码导入节点，并可进行修改或删除。虽然不支持订阅自动更新，但足够满足轻量用户对节点管理和分流的基本需求。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>VMess AEAD 加密在高封锁网络的作用？</h5></div>
+    <div class="panel-body">
+        AEAD 加密可防止数据篡改和流量特征泄露，降低被封锁和 DPI 检测风险。保证节点长期可用，提高数据传输安全性和访问可靠性，优化用户科学上网体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Mihomo 相比 Clash Premium 有哪些改进？</h5></div>
+    <div class="panel-body">
+        Mihomo 作为 Clash Premium 的开源替代品，移除了闭源依赖并优化了内存管理。它支持更多自定义规则和插件扩展，对开发者更友好，同时保持与 Clash 配置完全兼容。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>VMess AEAD 加密在高封锁环境的优势？</h5></div>
     <div class="panel-body">
         AEAD 加密可防止数据篡改和流量特征泄露，降低被检测风险。在高封锁网络中，保证节点可用性和连接稳定性，同时提升数据传输安全性，确保长期安全访问。<hr />    </div>
@@ -215,9 +230,9 @@
         伪装域名必须真实可访问且证书有效，否则客户端无法建立连接。正确配置可隐藏真实流量特征，降低被封锁和检测风险，提高节点安全性和长期可用性。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Vmess 的安全加密方式推荐使用哪种？</h5></div>
+    <div class="panel-heading"><h5>Sing-box 如何按端口分流不同类型流量？</h5></div>
     <div class="panel-body">
-        目前推荐使用 auto 或 none（结合 TLS 加密）以提升性能。旧版 AEAD 加密已被废弃，使用 TLS/XTLS 层提供的加密即可确保安全。过度加密反而增加 CPU 占用与延迟。<hr />    </div>
+        Sing-box 支持根据端口匹配流量，将不同应用流量分配到指定节点。结合策略组可实现精准分流，提高访问速度和网络稳定性，优化整体网络体验和管理效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Matsuri 的节点测速结果能影响策略组吗？</h5></div>
@@ -225,34 +240,19 @@
         可以。Matsuri 会将延迟最低的节点自动标记为优先节点，结合策略组，程序会优先选择最佳节点处理流量，保证访问速度和连接稳定性。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>如何用 iptables 限制 V2Ray 服务的访问来源？</h5></div>
-    <div class="panel-body">
-        使用 iptables 规则仅允许可信 IP 或 CDN 的中转 IP 访问服务端口，例如 `iptables -A INPUT -p tcp -s <trusted_ip> --dport 443 -j ACCEPT`，并在默认策略下拒绝其他来源，从而降低被扫描与滥用风险。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>VMess AEAD 加密在高封锁网络的作用？</h5></div>
-    <div class="panel-body">
-        AEAD 加密可防止数据篡改和流量特征泄露，降低被封锁和 DPI 检测风险。保证节点长期可用，提高数据传输安全性和访问可靠性，优化用户科学上网体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>Hysteria2 多路复用对短连接性能有何提升？</h5></div>
     <div class="panel-body">
         多路复用允许多个短连接共享同一通道，减少握手延迟和资源消耗。适合高频短连接场景，如游戏和即时通讯，可提高吞吐量和连接稳定性，优化整体网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Mihomo 相比 Clash Premium 有哪些改进？</h5></div>
+    <div class="panel-heading"><h5>Vmess 的安全加密方式推荐使用哪种？</h5></div>
     <div class="panel-body">
-        Mihomo 作为 Clash Premium 的开源替代品，移除了闭源依赖并优化了内存管理。它支持更多自定义规则和插件扩展，对开发者更友好，同时保持与 Clash 配置完全兼容。<hr />    </div>
+        目前推荐使用 auto 或 none（结合 TLS 加密）以提升性能。旧版 AEAD 加密已被废弃，使用 TLS/XTLS 层提供的加密即可确保安全。过度加密反而增加 CPU 占用与延迟。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Potatso Lite 是否可以手动管理多个节点？</h5></div>
+    <div class="panel-heading"><h5>如何用 iptables 限制 V2Ray 服务的访问来源？</h5></div>
     <div class="panel-body">
-        支持。用户可以手动输入节点参数或扫描二维码导入节点，并可进行修改或删除。虽然不支持订阅自动更新，但足够满足轻量用户对节点管理和分流的基本需求。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 如何按端口分流不同类型流量？</h5></div>
-    <div class="panel-body">
-        Sing-box 支持根据端口匹配流量，将不同应用流量分配到指定节点。结合策略组可实现精准分流，提高访问速度和网络稳定性，优化整体网络体验和管理效率。    </div>
+        使用 iptables 规则仅允许可信 IP 或 CDN 的中转 IP 访问服务端口，例如 `iptables -A INPUT -p tcp -s <trusted_ip> --dport 443 -j ACCEPT`，并在默认策略下拒绝其他来源，从而降低被扫描与滥用风险。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -300,16 +300,16 @@
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-10-18-clash-verge-rev-nodes.htm" title="V2ray Dog | 10月18日20.9M/S|免费Singbox节点/SSR节点/Trojan节点/Clash节点/V2ray节点/Shadowrocket节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 10月18日20.9M/S|免费Singbox节点/SSR节点/Trojan节点/Clash节点/V2ray节点/Shadowrocket节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-4-clash-meta-github.htm" title="V2ray Dog | 10月4日22M/S|免费Singbox节点/Clash节点/SSR节点/Trojan节点/V2ray节点/Shadowrocket节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 10月4日22M/S|免费Singbox节点/Clash节点/SSR节点/Trojan节点/V2ray节点/Shadowrocket节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-verge-rev-github-2026-10-27.htm" title="V2ray Dog | 10月27日20.9M/S|免费Singbox节点/Shadowrocket节点/SSR节点/Clash节点/V2ray节点/Trojan节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 10月27日20.9M/S|免费Singbox节点/Shadowrocket节点/SSR节点/Clash节点/V2ray节点/Trojan节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-2026-9-19.htm" title="V2ray Dog | 9月19日22.6M/S|免费SSR节点/Shadowrocket节点/V2ray节点/Clash节点/Trojan节点/Singbox节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 9月19日22.6M/S|免费SSR节点/Shadowrocket节点/V2ray节点/Clash节点/Trojan节点/Singbox节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-verge-rev-github-2026-9-3.htm" title="V2ray Dog | 9月3日22.4M/S|免费Shadowrocket节点/Singbox节点/Trojan节点/Clash节点/V2ray节点/SSR节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 9月3日22.4M/S|免费Shadowrocket节点/Singbox节点/Trojan节点/Clash节点/V2ray节点/SSR节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-9-2-free-node-subscribe.htm" title="V2ray Dog | 9月2日19.1M/S|免费V2ray节点/Singbox节点/Shadowrocket节点/Clash节点/Trojan节点/SSR节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 9月2日19.1M/S|免费V2ray节点/Singbox节点/Shadowrocket节点/Clash节点/Trojan节点/SSR节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-8-clash-verge-rev-nodes.htm" title="V2ray Dog | 10月8日20.2M/S|免费Trojan节点/Shadowrocket节点/SSR节点/Singbox节点/V2ray节点/Clash节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 10月8日20.2M/S|免费Trojan节点/Shadowrocket节点/SSR节点/Singbox节点/V2ray节点/Clash节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-30-clash-verge-rev-node-github.htm" title="V2ray Dog | 10月30日21M/S|免费Trojan节点/Clash节点/Shadowrocket节点/Singbox节点/V2ray节点/SSR节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 10月30日21M/S|免费Trojan节点/Clash节点/Shadowrocket节点/Singbox节点/V2ray节点/SSR节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-9-24-clash-meta-github.htm" title="V2ray Dog | 9月24日22.4M/S|免费Clash节点/Shadowrocket节点/SSR节点/Trojan节点/Singbox节点/V2ray节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 9月24日22.4M/S|免费Clash节点/Shadowrocket节点/SSR节点/Trojan节点/Singbox节点/V2ray节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-9-20-clash-meta-github.htm" title="V2ray Dog | 9月20日21.9M/S|免费V2ray节点/Shadowrocket节点/Trojan节点/Singbox节点/Clash节点/SSR节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 9月20日21.9M/S|免费V2ray节点/Shadowrocket节点/Trojan节点/Singbox节点/Clash节点/SSR节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-stash-2026-9-11.htm" title="V2ray Dog | 9月11日22M/S|免费V2ray节点/Shadowrocket节点/Singbox节点/Trojan节点/SSR节点/Clash节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 9月11日22M/S|免费V2ray节点/Shadowrocket节点/Singbox节点/Trojan节点/SSR节点/Clash节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/clash-verge-rev-node-2026-9-9.htm" title="V2ray Dog | 9月9日18.8M/S|免费Trojan节点/Singbox节点/Shadowrocket节点/Clash节点/V2ray节点/SSR节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 9月9日18.8M/S|免费Trojan节点/Singbox节点/Shadowrocket节点/Clash节点/V2ray节点/SSR节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-9-30-free-node-subscribe.htm" title="V2ray Dog | 9月30日22.4M/S|免费Singbox节点/V2ray节点/Trojan节点/Shadowrocket节点/SSR节点/Clash节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 9月30日22.4M/S|免费Singbox节点/V2ray节点/Trojan节点/Shadowrocket节点/SSR节点/Clash节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-4-clash-verge-rev-node-github.htm" title="V2ray Dog | 11月4日21.1M/S|免费Trojan节点/SSR节点/V2ray节点/Singbox节点/Clash节点/Shadowrocket节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 11月4日21.1M/S|免费Trojan节点/SSR节点/V2ray节点/Singbox节点/Clash节点/Shadowrocket节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-verge-rev-github-2026-9-3.htm" title="V2ray Dog | 9月3日22.4M/S|免费Shadowrocket节点/Singbox节点/Trojan节点/Clash节点/V2ray节点/SSR节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 9月3日22.4M/S|免费Shadowrocket节点/Singbox节点/Trojan节点/Clash节点/V2ray节点/SSR节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-stash-2026-10-13.htm" title="V2ray Dog | 10月13日21.3M/S|免费Clash节点/V2ray节点/Shadowrocket节点/Trojan节点/Singbox节点/SSR节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 10月13日21.3M/S|免费Clash节点/V2ray节点/Shadowrocket节点/Trojan节点/Singbox节点/SSR节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-9-6-free-node-subscribe.htm" title="V2ray Dog | 9月6日22.1M/S|免费Clash节点/Shadowrocket节点/Singbox节点/SSR节点/Trojan节点/V2ray节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 9月6日22.1M/S|免费Clash节点/Shadowrocket节点/Singbox节点/SSR节点/Trojan节点/V2ray节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-verge-rev-windows-2026-10-5.htm" title="V2ray Dog | 10月5日22.8M/S|免费Trojan节点/V2ray节点/Singbox节点/SSR节点/Shadowrocket节点/Clash节点节点推荐，线上V2ray机场订阅购买推荐">V2ray Dog | 10月5日22.8M/S|免费Trojan节点/V2ray节点/Singbox节点/SSR节点/Shadowrocket节点/Clash节点节点推荐，线上V2ray机场订阅购买推荐</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -321,7 +321,10 @@
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">27</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
+                <h4><span class="badge" style="float: right;">4</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+            </li>
+                        <li class="py-2">
+                <h4><span class="badge" style="float: right;">30</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">29</span> <a href="/date/2026-09/" title="2026-09 归档">2026-09</a></h4>
