@@ -1,4 +1,4 @@
-# V2ray Dog | 11月11日19.7M/S|免费Clash节点/Singbox节点/Shadowrocket节点/SSR节点/V2ray节点节点推荐，线上V2ray机场订阅购买推荐  更新时间 2026-11-11 09:48:27
+# V2ray Dog | 11月18日18.8M/S|免费Clash节点/SSR节点/V2ray节点/Shadowrocket节点/Singbox节点节点推荐，线上V2ray机场订阅购买推荐  更新时间 2026-11-18 11:42:22
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://freeproxynode.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://freeproxynode.github.io/uploads/2026/11/0-20261111.yaml
-- https://freeproxynode.github.io/uploads/2026/11/1-20261111.yaml
-- https://freeproxynode.github.io/uploads/2026/11/2-20261111.yaml
-- https://freeproxynode.github.io/uploads/2026/11/3-20261111.yaml
-- https://freeproxynode.github.io/uploads/2026/11/4-20261111.yaml
+- https://freeproxynode.github.io/uploads/2026/11/0-20261118.yaml
+- https://freeproxynode.github.io/uploads/2026/11/1-20261118.yaml
+- https://freeproxynode.github.io/uploads/2026/11/2-20261118.yaml
+- https://freeproxynode.github.io/uploads/2026/11/3-20261118.yaml
+- https://freeproxynode.github.io/uploads/2026/11/4-20261118.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://freeproxynode.github.io/uploads/2026/11/0-20261111.txt
-- https://freeproxynode.github.io/uploads/2026/11/1-20261111.txt
-- https://freeproxynode.github.io/uploads/2026/11/2-20261111.txt
-- https://freeproxynode.github.io/uploads/2026/11/3-20261111.txt
-- https://freeproxynode.github.io/uploads/2026/11/4-20261111.txt
+- https://freeproxynode.github.io/uploads/2026/11/0-20261118.txt
+- https://freeproxynode.github.io/uploads/2026/11/1-20261118.txt
+- https://freeproxynode.github.io/uploads/2026/11/2-20261118.txt
+- https://freeproxynode.github.io/uploads/2026/11/3-20261118.txt
+- https://freeproxynode.github.io/uploads/2026/11/4-20261118.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://freeproxynode.github.io/uploads/2026/11/20261111.json
+- https://freeproxynode.github.io/uploads/2026/11/20261118.json
 
 ## 更多Clash节点订阅 ：
 
